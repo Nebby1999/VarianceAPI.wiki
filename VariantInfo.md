@@ -79,4 +79,4 @@ Something worth mentioning, Whenever you find your prefab that you want to modif
 
 * **Extra Component**: Accepts only a VariantExtraComponent scriptable object, information on them can be found [here]
 
-* **Custom Death State**: Used to replace or modify a variant's DeathState.
+* **Custom Death State**: Used to replace or modify a variant's DeathState. Accepts only a fully qualified class name.
