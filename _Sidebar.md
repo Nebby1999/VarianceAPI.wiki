@@ -1,6 +1,6 @@
 # VAPI: Scriptable Objects
 
-[VariantInfo]
+[VariantInfo](https://github.com/Nebby1999/VarianceAPI/wiki/VariantInfo)
 
 [VariantOverrideName]
 
