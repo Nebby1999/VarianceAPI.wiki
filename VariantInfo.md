@@ -13,7 +13,7 @@ Something worth mentioning, Whenever you find your prefab that you want to modif
 
 * **OverrideName Array**: The OverrideName Array accepts only VariantOverrideName scriptable objects, information on them can be found [here](https://github.com/Nebby1999/VarianceAPI/wiki/Variant-Override-Name)
 
-* **Is Modded**: Wether or not the body youre trying to target is from a Mod. If you try to access the body of name "MoffenClayManBody". you'll find that the body does not exist at runtime and instead exists once the BodyCatalog gets initialized. as such, IsModded causes VAPI to search the BodyCatalog once its initalized and then add the VariantHandler component to said modded body.
+* **Is Modded**: Wether or not the body youre trying to target is from a Mod. If you try to access the body of name "MoffenClayManBody". you'll find that the body does not exist at runtime and instead exists once the BodyCatalog gets initialized. as such, IsModded causes VAPI to search the BodyCatalog once its initalized and then add the VariantHandler component to said modded body. It is also reccomended that this is used if youre using modded items or equipments on your Variant.
 
 * **Variant Config**: Accepts only VariantConfig Scriptable object, information on them can be found [here]
 
