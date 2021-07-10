@@ -2,7 +2,7 @@
 
 [VariantInfo](https://github.com/Nebby1999/VarianceAPI/wiki/VariantInfo)
 
-[VariantOverrideName]
+[VariantOverrideName](https://github.com/Nebby1999/VarianceAPI/wiki/Variant-Override-Name)
 
 [VariantConfig]
 
