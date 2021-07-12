@@ -52,7 +52,7 @@ Due to the length of the scriptable object itself, it is separated in 5 distinct
 | Variable Name | Description |
 |--|--|
 | Arrival Message | Used for Rare and Legendary Variants<br>If left empty it'll announce a generic message. |
-|Mesh Replacement Array|Accepts only VariantMeshReplacement scriptable objects<br>Information on them can be found [here]|
+|Mesh Replacement Array|Accepts only VariantMeshReplacement scriptable objects<br>Information on them can be found [here](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMeshReplacement)|
 |Material Replacement Array|Accepts only VariantMaterialReplacement scriptable objects<br>Information on them can be found [here]|
 |Light Replacement Array|Accepts only VariantLightReplacement scriptable objects, information on them can be found [here]|
 |Size Modifier|Accepts only a VariantSizeModifier scriptable object<br> information on them can be found [here]|
