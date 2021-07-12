@@ -9,6 +9,6 @@
 * [VariantSkillReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantSkillReplacement)
 * [VariantMeshReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMeshReplacement)
 * [VariantMaterialReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMaterialReplacement)
-* [VariantLightReplacement]
+* [VariantLightReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantLightReplacement)
 * [VariantSizeModifier]
 * [VariantExtraComponent]
