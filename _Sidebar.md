@@ -3,7 +3,7 @@
 * [VariantOverrideName](https://github.com/Nebby1999/VarianceAPI/wiki/Variant-Override-Name)
 * [VariantConfig](https://github.com/Nebby1999/VarianceAPI/wiki/VariantConfig)
 * [CustomVariantReward](https://github.com/Nebby1999/VarianceAPI/wiki/CustomVariantReward)
-* [VariantInventory]
+* [VariantInventory](https://github.com/Nebby1999/VarianceAPI/wiki/VariantInventory)
 * [EquipmentInfo]
 * [VariantBuff(NYI)]
 * [VariantSkillReplacement]
