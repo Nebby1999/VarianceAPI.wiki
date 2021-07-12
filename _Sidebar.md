@@ -6,7 +6,7 @@
 * [VariantInventory](https://github.com/Nebby1999/VarianceAPI/wiki/VariantInventory)
 * [EquipmentInfo](https://github.com/Nebby1999/VarianceAPI/wiki/EquipmentInfo)
 * [VariantBuff](https://github.com/Nebby1999/VarianceAPI/wiki/VariantBuff)
-* [VariantSkillReplacement]
+* [VariantSkillReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantSkillReplacement)
 * [VariantMeshReplacement]
 * [VariantMaterialReplacement]
 * [VariantLightReplacement]
