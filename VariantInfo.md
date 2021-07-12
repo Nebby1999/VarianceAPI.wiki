@@ -33,7 +33,7 @@ Due to the length of the scriptable object itself, it is separated in 5 distinct
 |--|--|
 | Variant Inventory | Accepts only a VariantInventory scriptable object<br>Information on them can be found [here](https://github.com/Nebby1999/VarianceAPI/wiki/VariantInventory) |
 |Custom Equipment|Accepts only an EquipmentInfo scriptable object<br>Information on them can be found [here](https://github.com/Nebby1999/VarianceAPI/wiki/EquipmentInfo)|
-|Buff Array| Accepts only VariantBuff scriptable objects<br>Information on them can be found [here]|
+|Buff Array| Accepts only VariantBuff scriptable objects<br>Information on them can be found [here](https://github.com/Nebby1999/VarianceAPI/wiki/VariantBuff)|
 |Skill Replacement Array|Accepts only VariantSkillReplacement Scriptable Objects<br>Information on them can be found [here]|
 
 ## Stat Modifiers
