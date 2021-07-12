@@ -23,7 +23,7 @@ Due to the length of the scriptable object itself, it is separated in 5 distinct
 | Variable Name | Description |
 |--|--|
 | Gives Rewards | Wether or not the variant gives rewards or<br>if its used in rewards calculations. |
-|Custom Variant Reward|Accepts only a CustomVariantReward Scriptable Object<br>Information on them can be found [here]|
+|Custom Variant Reward|Accepts only a CustomVariantReward Scriptable Object<br>Information on them can be found [here](https://github.com/Nebby1999/VarianceAPI/wiki/CustomVariantReward)|
 
 
 ## Custom Inventory & Skills
