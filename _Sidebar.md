@@ -10,5 +10,5 @@
 * [VariantMeshReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMeshReplacement)
 * [VariantMaterialReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMaterialReplacement)
 * [VariantLightReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantLightReplacement)
-* [VariantSizeModifier]
+* [VariantSizeModifier](https://github.com/Nebby1999/VarianceAPI/wiki/VariantSizeReplacement)
 * [VariantExtraComponent]
