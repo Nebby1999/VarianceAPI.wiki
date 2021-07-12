@@ -11,4 +11,4 @@
 * [VariantMaterialReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMaterialReplacement)
 * [VariantLightReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantLightReplacement)
 * [VariantSizeModifier](https://github.com/Nebby1999/VarianceAPI/wiki/VariantSizeReplacement)
-* [VariantExtraComponent]
+* [VariantExtraComponent](https://github.com/Nebby1999/VarianceAPI/wiki/VariantExtraComponent)
