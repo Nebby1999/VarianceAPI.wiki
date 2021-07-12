@@ -4,7 +4,7 @@
 * [VariantConfig](https://github.com/Nebby1999/VarianceAPI/wiki/VariantConfig)
 * [CustomVariantReward](https://github.com/Nebby1999/VarianceAPI/wiki/CustomVariantReward)
 * [VariantInventory](https://github.com/Nebby1999/VarianceAPI/wiki/VariantInventory)
-* [EquipmentInfo]
+* [EquipmentInfo](https://github.com/Nebby1999/VarianceAPI/wiki/EquipmentInfo)
 * [VariantBuff(NYI)]
 * [VariantSkillReplacement]
 * [VariantMeshReplacement]
