@@ -8,7 +8,7 @@
 * [VariantBuff](https://github.com/Nebby1999/VarianceAPI/wiki/VariantBuff)
 * [VariantSkillReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantSkillReplacement)
 * [VariantMeshReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMeshReplacement)
-* [VariantMaterialReplacement]
+* [VariantMaterialReplacement](https://github.com/Nebby1999/VarianceAPI/wiki/VariantMaterialReplacement)
 * [VariantLightReplacement]
 * [VariantSizeModifier]
 * [VariantExtraComponent]
